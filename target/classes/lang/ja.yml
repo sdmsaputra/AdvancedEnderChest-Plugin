@@ -1,0 +1,24 @@
+# Japanese messages for AdvancedEnderChest (Placeholder)
+prefix: "&d[AEC] &r"
+commands:
+  reload: "&a設定とメッセージがリロードされました。"
+  no-permission: "&cこのコマンドを使用する権限がありません。"
+  player-not-found: "&cプレイヤー '%player%' が見つかりません。"
+  invalid-usage: "&c無効な使用法です。使用法: %usage%"
+  must-be-player: "&cこのコマンドはプレイヤーのみが実行できます。"
+enderchest:
+  opening-own: "&aエンダーチェストを開いています..."
+  opening-other: "&a%player% のエンダーチェストを開いています..."
+unlock:
+  success: "&a%player% のために %rows% 行を正常にアンロックしました。"
+  invalid-rows: "&c無効な行数です。1から6の間でなければなりません。"
+cleanup:
+  starting: "&a非アクティブなプレイヤーデータのクリーンアップを開始しています..."
+  finished: "&aクリーンアップが完了しました。%count% 人の非アクティブなプレイヤーのデータを削除しました。"
+migrate:
+  starting: "&aデータベースを %type% に移行しています... サーバーが遅れる可能性があります。"
+  success: "&aデータベースの %type% への移行が正常に完了しました。"
+  error: "&cデータベースの移行中にエラーが発生しました。コンソールを確認してください。"
+  already-using: "&cすでに %type% データベースを使用しています。"
+gui:
+  locked-slot: "&cこのスロットはロックされています。"

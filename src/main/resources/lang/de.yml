@@ -1,0 +1,24 @@
+# German messages for AdvancedEnderChest (Placeholder)
+prefix: "&d[AEC] &r"
+commands:
+  reload: "&aKonfiguration und Nachrichten wurden neu geladen."
+  no-permission: "&cDu hast keine Berechtigung, diesen Befehl zu verwenden."
+  player-not-found: "&cSpieler '%player%' nicht gefunden."
+  invalid-usage: "&cFalsche Verwendung. Benutze: %usage%"
+  must-be-player: "&cDieser Befehl kann nur von einem Spieler ausgeführt werden."
+enderchest:
+  opening-own: "&aÖffne deine EnderChest..."
+  opening-other: "&aÖffne die EnderChest von %player%..."
+unlock:
+  success: "&aErfolgreich %rows% Reihe(n) für %player% freigeschaltet."
+  invalid-rows: "&cUngültige Anzahl von Reihen. Muss zwischen 1 und 6 liegen."
+cleanup:
+  starting: "&aStarte die Bereinigung der Daten inaktiver Spieler..."
+  finished: "&aBereinigung abgeschlossen. Daten für %count% inaktive Spieler entfernt."
+migrate:
+  starting: "&aStarte die Datenbankmigration zu %type%... Der Server könnte laggen."
+  success: "&aDatenbankmigration zu %type% erfolgreich abgeschlossen."
+  error: "&cBei der Datenbankmigration ist ein Fehler aufgetreten. Überprüfe die Konsole."
+  already-using: "&cDu verwendest bereits die %type%-Datenbank."
+gui:
+  locked-slot: "&cDieser Slot ist gesperrt."

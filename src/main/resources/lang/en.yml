@@ -1,0 +1,45 @@
+# English messages for AdvancedEnderChest
+prefix: "&d[AEC] &r"
+
+# General command messages
+commands:
+  reload: "&aConfiguration and messages have been reloaded."
+  no-permission: "&cYou do not have permission to use this command."
+  player-not-found: "&cPlayer '%player%' not found."
+  invalid-usage: "&cInvalid usage. Use: %usage%"
+  must-be-player: "&cThis command can only be run by a player."
+
+# /enderchest open
+enderchest:
+  opening-own: "&aOpening your EnderChest..."
+  opening-other: "&aOpening %player%'s EnderChest..."
+
+# /enderchest unlock
+unlock:
+  success: "&aSuccessfully unlocked %rows% row(s) for %player%."
+  invalid-rows: "&cInvalid number of rows. Must be between 1 and 6."
+
+# /enderchest cleanup
+cleanup:
+  starting: "&aStarting inactive player data cleanup..."
+  finished: "&aCleanup finished. Removed data for %count% inactive players."
+
+# /enderchest migrate
+migrate:
+  starting: "&aStarting database migration to %type%... The server may lag."
+  success: "&aDatabase migration to %type% completed successfully."
+  error: "&cAn error occurred during database migration. Check the console."
+  already-using: "&cYou are already using the %type% database."
+
+# GUI related messages
+gui:
+  locked-slot: "&cThis slot is locked."
+  # The title is in config.yml, but you can override it here per-language if you want.
+  # title: "&5%player%'s EnderChest"
+
+# PlaceholderAPI messages
+placeholders:
+  unlocked-rows: "%unlocked_rows%"
+  max-rows: "%max_rows%"
+  used-slots: "%used_slots%"
+  total-slots: "%total_slots%"

@@ -1,0 +1,47 @@
+# -------------------------------------------------- #
+#             AdvancedEnderChest Config              #
+# -------------------------------------------------- #
+
+# Database settings
+# type: can be "sqlite" or "mysql"
+database:
+  type: "sqlite"
+  # --- MySQL settings ---
+  # These are only used if the type is "mysql"
+  mysql:
+    host: "localhost"
+    port: 3306
+    database: "enderchest"
+    username: "user"
+    password: "password"
+    # Additional connection pool settings
+    pool-settings:
+      maximum-pool-size: 10
+      minimum-idle: 5
+      connection-timeout: 30000 # 30 seconds
+      idle-timeout: 600000 # 10 minutes
+      max-lifetime: 1800000 # 30 minutes
+
+# Language settings
+# The default language file to use (e.g., "en.yml").
+# The plugin will look for a file with this name in the "lang" folder.
+language: "en"
+
+# Player data cleanup
+# Automatically delete EnderChest data for players who have been inactive for a certain number of days.
+# Set to 0 to disable.
+cleanup:
+  inactive-days: 90
+
+# Custom sounds
+# Format: SOUND_NAME,volume,pitch
+# You can find a list of sound names here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+sounds:
+  open: "ENTITY_ENDER_CHEST_OPEN,1.0,1.0"
+  close: "ENTITY_ENDER_CHEST_CLOSE,1.0,1.0"
+
+# GUI settings
+# The default title for the EnderChest GUI.
+# Placeholders: %player%, %rows%, %total_slots%
+gui:
+  title: "&5%player%'s EnderChest"

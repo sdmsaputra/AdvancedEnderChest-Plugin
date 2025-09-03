@@ -1,0 +1,24 @@
+# Indonesian messages for AdvancedEnderChest (Placeholder)
+prefix: "&d[AEC] &r"
+commands:
+  reload: "&aKonfigurasi dan pesan telah dimuat ulang."
+  no-permission: "&cAnda tidak memiliki izin untuk menggunakan perintah ini."
+  player-not-found: "&cPemain '%player%' tidak ditemukan."
+  invalid-usage: "&cPenggunaan tidak valid. Gunakan: %usage%"
+  must-be-player: "&cPerintah ini hanya dapat dijalankan oleh pemain."
+enderchest:
+  opening-own: "&aMembuka EnderChest Anda..."
+  opening-other: "&aMembuka EnderChest milik %player%..."
+unlock:
+  success: "&aSukses membuka %rows% baris untuk %player%."
+  invalid-rows: "&cJumlah baris tidak valid. Harus antara 1 dan 6."
+cleanup:
+  starting: "&aMemulai pembersihan data pemain yang tidak aktif..."
+  finished: "&aPembersihan selesai. Menghapus data untuk %count% pemain yang tidak aktif."
+migrate:
+  starting: "&aMemulai migrasi basis data ke %type%... Server mungkin akan mengalami lag."
+  success: "&aMigrasi basis data ke %type% berhasil diselesaikan."
+  error: "&cTerjadi kesalahan saat migrasi basis data. Periksa konsol."
+  already-using: "&cAnda sudah menggunakan basis data %type%."
+gui:
+  locked-slot: "&cSlot ini terkunci."

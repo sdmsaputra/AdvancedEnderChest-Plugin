@@ -1,0 +1,24 @@
+# Chinese (Simplified) messages for AdvancedEnderChest (Placeholder)
+prefix: "&d[AEC] &r"
+commands:
+  reload: "&a配置和消息已重新加载。"
+  no-permission: "&c你没有权限使用此命令。"
+  player-not-found: "&c未找到玩家 '%player%'。"
+  invalid-usage: "&c用法无效。请使用: %usage%"
+  must-be-player: "&c此命令只能由玩家运行。"
+enderchest:
+  opening-own: "&a正在打开你的末影箱..."
+  opening-other: "&a正在打开 %player% 的末影箱..."
+unlock:
+  success: "&a已成功为 %player% 解锁 %rows% 行。"
+  invalid-rows: "&c无效的行数。必须在 1 到 6 之间。"
+cleanup:
+  starting: "&a开始清理不活跃玩家数据..."
+  finished: "&a清理完成。已删除 %count% 名不活跃玩家的数据。"
+migrate:
+  starting: "&a开始将数据库迁移到 %type%... 服务器可能会出现延迟。"
+  success: "&a数据库成功迁移到 %type%。"
+  error: "&c数据库迁移过程中发生错误。请检查控制台。"
+  already-using: "&c你已经在使用 %type% 数据库。"
+gui:
+  locked-slot: "&c此槽位已锁定。"

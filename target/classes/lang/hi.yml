@@ -1,0 +1,24 @@
+# Hindi messages for AdvancedEnderChest (Placeholder)
+prefix: "&d[AEC] &r"
+commands:
+  reload: "&aकॉन्फ़िगरेशन और संदेश रीलोड हो गए हैं।"
+  no-permission: "&cआपके पास इस कमांड का उपयोग करने की अनुमति नहीं है।"
+  player-not-found: "&cखिलाड़ी '%player%' नहीं मिला।"
+  invalid-usage: "&cअमान्य उपयोग। उपयोग करें: %usage%"
+  must-be-player: "&cयह कमांड केवल एक खिलाड़ी द्वारा चलाया जा सकता है।"
+enderchest:
+  opening-own: "&aअपना एंडर चेस्ट खोल रहा है..."
+  opening-other: "&a%player% का एंडर चेस्ट खोल रहा है..."
+unlock:
+  success: "&a%player% के लिए %rows% पंक्ति(याँ) सफलतापूर्वक अनलॉक की गईं।"
+  invalid-rows: "&cअमान्य पंक्तियों की संख्या। 1 और 6 के बीच होनी चाहिए।"
+cleanup:
+  starting: "&aनिष्क्रिय खिलाड़ियों के डेटा की सफाई शुरू हो रही है..."
+  finished: "&aसफाई समाप्त। %count% निष्क्रिय खिलाड़ियों का डेटा हटा दिया गया।"
+migrate:
+  starting: "&aडेटाबेस को %type% में माइग्रेट करना शुरू हो रहा है... सर्वर में लैग हो सकता है।"
+  success: "&aडेटाबेस को %type% में सफलतापूर्वक माइग्रेट किया गया।"
+  error: "&cडेटाबेस माइग्रेशन के दौरान एक त्रुटि हुई। कंसोल की जाँच करें।"
+  already-using: "&cआप पहले से ही %type% डेटाबेस का उपयोग कर रहे हैं।"
+gui:
+  locked-slot: "&cयह स्लॉट बंद है।"

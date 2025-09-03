@@ -1,0 +1,56 @@
+name: AdvancedEnderChest
+version: '${project.version}'
+main: com.minekarta.advancedenderchest.AdvancedEnderChest
+api-version: '1.20'
+authors: [Minekarta Studio]
+description: A premium EnderChest plugin with advanced features.
+website: https://minekarta.com
+depend: [PlaceholderAPI]
+
+commands:
+  enderchest:
+    description: Main command for AdvancedEnderChest.
+    aliases: [aec, advancedenderchest]
+    permission: advancedenderchest.open
+    usage: /<command> [subcommand]
+
+permissions:
+  advancedenderchest.open:
+    description: Allows opening your own EnderChest.
+    default: true
+  advancedenderchest.reload:
+    description: Allows reloading the plugin's configuration.
+    default: op
+  advancedenderchest.cleanup:
+    description: Allows forcing a cleanup of inactive players' data.
+    default: op
+  advancedenderchest.migrate:
+    description: Allows migrating the database.
+    default: op
+  advancedenderchest.unlock:
+    description: Allows unlocking EnderChest rows for players.
+    default: op
+  advancedenderchest.staff.view:
+    description: Allows viewing other players' EnderChests.
+    default: op
+  advancedenderchest.staff.edit:
+    description: Allows editing other players' EnderChests.
+    default: op
+  advancedenderchest.size.1:
+    description: Grants access to 1 row in the EnderChest.
+    default: true
+  advancedenderchest.size.2:
+    description: Grants access to 2 rows in the EnderChest.
+    default: false
+  advancedenderchest.size.3:
+    description: Grants access to 3 rows in the EnderChest.
+    default: false
+  advancedenderchest.size.4:
+    description: Grants access to 4 rows in the EnderChest.
+    default: false
+  advancedenderchest.size.5:
+    description: Grants access to 5 rows in the EnderChest.
+    default: false
+  advancedenderchest.size.6:
+    description: Grants access to 6 rows in the EnderChest.
+    default: false

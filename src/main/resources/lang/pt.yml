@@ -1,0 +1,24 @@
+# Portuguese messages for AdvancedEnderChest (Placeholder)
+prefix: "&d[AEC] &r"
+commands:
+  reload: "&aConfiguração e mensagens recarregadas."
+  no-permission: "&cVocê не tem permissão para usar este comando."
+  player-not-found: "&cJogador '%player%' não encontrado."
+  invalid-usage: "&cUtilização inválida. Use: %usage%"
+  must-be-player: "&cEste comando só pode ser executado por um jogador."
+enderchest:
+  opening-own: "&aA abrir o seu EnderChest..."
+  opening-other: "&aA abrir o EnderChest de %player%..."
+unlock:
+  success: "&a%rows% linha(s) desbloqueada(s) com sucesso para %player%."
+  invalid-rows: "&cNúmero de linhas inválido. Deve ser entre 1 e 6."
+cleanup:
+  starting: "&aA iniciar a limpeza de dados de jogadores inativos..."
+  finished: "&aLimpeza concluída. Foram removidos os dados de %count% jogadores inativos."
+migrate:
+  starting: "&aA iniciar a migração da base de dados para %type%... O servidor pode sofrer atrasos."
+  success: "&aMigração da base de dados para %type% concluída com sucesso."
+  error: "&cOcorreu um erro durante a migração da base de dados. Verifique a consola."
+  already-using: "&cJá está a utilizar a base de dados %type%."
+gui:
+  locked-slot: "&cEste espaço está bloqueado."

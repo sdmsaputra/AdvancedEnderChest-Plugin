@@ -1,0 +1,24 @@
+# Russian messages for AdvancedEnderChest (Placeholder)
+prefix: "&d[AEC] &r"
+commands:
+  reload: "&aКонфигурация и сообщения перезагружены."
+  no-permission: "&cУ вас нет прав для использования этой команды."
+  player-not-found: "&cИгрок '%player%' не найден."
+  invalid-usage: "&cНеверное использование. Используйте: %usage%"
+  must-be-player: "&cЭту команду может выполнять только игрок."
+enderchest:
+  opening-own: "&aОткрываем ваш Эндер-сундук..."
+  opening-other: "&aОткрываем Эндер-сундук игрока %player%..."
+unlock:
+  success: "&aУспешно разблокировано %rows% строк для игрока %player%."
+  invalid-rows: "&cНеверное количество строк. Должно быть от 1 до 6."
+cleanup:
+  starting: "&aНачинаем очистку данных неактивных игроков..."
+  finished: "&aОчистка завершена. Удалены данные %count% неактивных игроков."
+migrate:
+  starting: "&aНачинаем миграцию базы данных в %type%... Сервер может лагать."
+  success: "&aМиграция базы данных в %type% успешно завершена."
+  error: "&cВо время миграции базы данных произошла ошибка. Проверьте консоль."
+  already-using: "&cВы уже используете базу данных %type%."
+gui:
+  locked-slot: "&cЭтот слот заблокирован."
